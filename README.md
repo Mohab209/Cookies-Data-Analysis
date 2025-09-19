@@ -1,18 +1,43 @@
 # Cookies-Data-Analysis
-Power BI project: Cookies Dashboard 🍪📊
-This dashboard was a great learning experience where I deepened my understanding of: 
- ✅ Calculated columns
- ✅ Measures
- ✅ Color harmony to enhance visual appeal
+# 🍪 Cookies Dashboard — Power BI Project
 
-🔍 Key Insights:
-Total Revenue: 4.69M
-Total Profit: 2.72M
-Top-performing state: WI (highest units sold & profit)
-Lowest-performing state: WA
-Best-selling product: Chocolate Chip
-Least profitable product: Fortune Cookie
-Most active customer: Customer #3
-Least active customer: Customer #1
-Profit accounts for ~58% of revenue
-Q3 2019 showed a loss, while Q4 2020 had the highest profit
+This dashboard was a great learning experience where I deepened my understanding of:
+
+- ✅ **Calculated Columns**
+- ✅ **Measures**
+- ✅ **Color Harmony** to enhance visual appeal
+
+---
+
+## 🔍 Key Insights
+
+| Metric                        | Value / Insight                            |
+|------------------------------|--------------------------------------------|
+| **Total Revenue**            | \$4.69M                                     |
+| **Total Profit**             | \$2.72M                                     |
+| **Top-performing State**     | **WI** — Highest units sold & profit       |
+| **Lowest-performing State**  | **WA**                                      |
+| **Best-selling Product**     | **Chocolate Chip**                         |
+| **Least Profitable Product** | **Fortune Cookie**                         |
+| **Most Active Customer**     | **Customer #3**                            |
+| **Least Active Customer**    | **Customer #1**                            |
+| **Profit Margin**            | ~58% of revenue                            |
+| **Quarterly Highlights**     | Q3 2019 showed a loss; Q4 2020 had highest profit |
+
+---
+
+## 📈 Tools & Techniques Used
+
+- Power BI Desktop  
+- DAX (Data Analysis Expressions)  
+- Visual design principles for dashboard clarity
+
+---
+
+## 📚 Notes
+
+This project helped reinforce key concepts in data modeling and storytelling through visuals. It also laid the groundwork for future enhancements like dynamic filtering and KPI tracking.
+
+---
+
+Feel free to fork, star, or reach out for collaboration or feedback!
