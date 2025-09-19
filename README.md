@@ -41,3 +41,7 @@ This project helped reinforce key concepts in data modeling and storytelling thr
 ---
 
 Feel free to fork, star, or reach out for collaboration or feedback!
+
+## Dashboard
+
+![Cookies Dashboard](CookieDashboard.png) 
