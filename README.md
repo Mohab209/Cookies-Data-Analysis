@@ -1,5 +1,7 @@
 # Cookies Sales Dashboard
 
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-1F4E79?style=flat-square)
+
 Power BI dashboard on cookie sales: revenue and profit by state, product, customer and quarter.
 
 ![Dashboard preview](images/dashboard.png)
@@ -34,3 +36,9 @@ Power BI · DAX (measures and calculated columns)
 ## How to open
 
 Download the `.pbix` file and open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
+
+---
+
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
+
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
