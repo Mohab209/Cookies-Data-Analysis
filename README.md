@@ -1,47 +1,44 @@
-# Cookies-Data-Analysis
-# 🍪 Cookies Dashboard — Power BI Project
+# Cookies Sales Dashboard
 
-This dashboard was a great learning experience where I deepened my understanding of:
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-1F4E79?style=flat-square)
 
-- ✅ **Calculated Columns**
-- ✅ **Measures**
-- ✅ **Color Harmony** to enhance visual appeal
+Power BI dashboard on cookie sales: revenue and profit by state, product, customer and quarter.
+
+![Dashboard preview](images/dashboard.png)
+
+## Headline numbers
+
+| Metric | Value |
+| --- | --- |
+| Revenue | $4.69M |
+| Profit | $2.72M |
+| Profit margin | ~58% |
+
+## Key insights
+
+- Chocolate Chip earns the most profit (about $1.01M); Fortune Cookie the least (about $77K).
+- WI leads the five states in units sold and profit; WA is last.
+- Customer 3 places the most orders and customer 1 the fewest.
+- Quarterly profit was lowest in Q3 2019 ($0.12M) and highest in Q4 2020 ($0.62M).
+
+## Tools
+
+Power BI · DAX (measures and calculated columns)
+
+## Repository structure
+
+```text
+├── dashboard/Cookie Data.pbix
+├── images/dashboard.png
+└── README.md
+```
+
+## How to open
+
+Download the `.pbix` file and open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
 
 ---
 
-## 🔍 Key Insights
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
 
-| Metric                        | Value / Insight                            |
-|------------------------------|--------------------------------------------|
-| **Total Revenue**            | \$4.69M                                     |
-| **Total Profit**             | \$2.72M                                     |
-| **Top-performing State**     | **WI** — Highest units sold & profit       |
-| **Lowest-performing State**  | **WA**                                      |
-| **Best-selling Product**     | **Chocolate Chip**                         |
-| **Least Profitable Product** | **Fortune Cookie**                         |
-| **Most Active Customer**     | **Customer #3**                            |
-| **Least Active Customer**    | **Customer #1**                            |
-| **Profit Margin**            | ~58% of revenue                            |
-| **Quarterly Highlights**     | Q3 2019 showed a loss; Q4 2020 had highest profit |
-
----
-
-## 📈 Tools & Techniques Used
-
-- Power BI Desktop  
-- DAX (Data Analysis Expressions)  
-- Visual design principles for dashboard clarity
-
----
-
-## 📚 Notes
-
-This project helped reinforce key concepts in data modeling and storytelling through visuals. It also laid the groundwork for future enhancements like dynamic filtering and KPI tracking.
-
----
-
-Feel free to fork, star, or reach out for collaboration or feedback!
-
-## Dashboard
-
-![Cookies Dashboard](CookieDashboard.png) 
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
